@@ -6,6 +6,9 @@ A **production-ready** Business Intelligence dashboard for e-commerce data analy
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28-ff69b4)
 
+## Live Dashboard: 
+https://e-commerce-business-intelligence-dashboard-shreeram.streamlit.app/
+
 ## 🎯 Features
 
 ### ✨ Core Capabilities
