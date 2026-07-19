@@ -76,13 +76,17 @@ A **production-ready** Business Intelligence dashboard for e-commerce data analy
 | **Deployment** | Streamlit Cloud, Heroku, AWS |
 
 ## 📋 Project Structure
-ecommerce-bi-dashboard/ 
-├── app.py # Main Streamlit application 
-├── data_processor.py # Data cleaning and KPI calculation 
-├── visualizations.py # Plotly chart creation 
-├── requirements.txt # Python dependencies 
-├── README.md # Documentation 
-├── .gitignore
+```
+E-Commerce-Business-Intelligence-Dashboard/
+├── app.py
+├── data_processor.py
+├── visualizations.py
+├── config.toml
+├── requirements.txt
+├── pyproject.toml
+├── README.md
+└── .gitignore
+```
 
 ## Manual Installation
 #### 1. Clone repository (if using Git)
