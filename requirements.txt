@@ -1,0 +1,7 @@
+streamlit>=1.49.0
+plotly>=6.0.0
+requests>=2.32.4
+python-dateutil>=2.9.0.post0
+numpy>=2.3.0
+pandas>=2.3.0
+pyarrow>=21.0.0
