@@ -4,8 +4,6 @@ A **production-ready** Business Intelligence dashboard for e-commerce data analy
 
 ![Dashboard](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75)
-![Streamlit Cloud](https://img.shields.io/badge/Streamlit%20Cloud-Deployment-FF4B4B)
 ![Streamlit](https://img.shields.io/badge/Streamlit-red)
 ![Pandas](https://img.shields.io/badge/Pandas-150458)
 ![NumPy](https://img.shields.io/badge/NumPy-013243)
